@@ -1,0 +1,29 @@
+aid: smsgatewayhub-com
+name: SMSGatewayHub
+description: 'SMSGatewayHub is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/smsgatewayhub-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-12'
+modified: '2026-12-12'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://www.smsgatewayhub.com/
+- type: Documentation
+  url: https://www.smsgatewayhub.com/?utm_source=apis-io&utm_medium=directory&utm_campaign=launch
+x-submission-notes: Add WhatsApp Business API and RCS messaging alongside SMS. Send approved WhatsApp
+  templates, run chatbots, and deliver RCS messages with a verified sender name, images and action buttons,
+  with SMS fal
+x-submission-probe: root 200, invented path 404, docs -
